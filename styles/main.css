@@ -1,0 +1,63 @@
+header {
+    visibility: hidden;
+}
+
+.main > div {
+    padding-top: 90px;
+    padding-bottom: 70px;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+
+    background: linear-gradient(
+        90deg,
+        #111827,
+        #1f2937,
+        #374151
+    );
+
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 30px;
+
+    z-index: 999999;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+
+    background: linear-gradient(
+        90deg,
+        #111827,
+        #1f2937,
+        #374151
+    );
+
+    color: white;
+
+    text-align: center;
+
+    padding: 12px;
+
+    z-index: 999999;
+}
+
+.nav-pill {
+    background: rgba(255,255,255,0.15);
+    padding: 6px 12px;
+    border-radius: 20px;
+}
